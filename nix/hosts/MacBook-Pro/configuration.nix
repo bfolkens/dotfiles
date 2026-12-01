@@ -131,7 +131,6 @@ in
       starship
       terrahour
       # texliveFull
-      theharvester
       ticker
       trippy
       ttl
