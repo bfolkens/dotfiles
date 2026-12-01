@@ -123,6 +123,7 @@ in
       rmlint
       # rmpc
       sd
+      sherlock
       sig
       skopeo
       sox
@@ -130,6 +131,7 @@ in
       starship
       terrahour
       # texliveFull
+      theharvester
       ticker
       trippy
       ttl
