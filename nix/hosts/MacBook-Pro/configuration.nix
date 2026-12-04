@@ -365,11 +365,11 @@ in
       "com.apple.swipescrolldirection" = true;
     };
     menuExtraClock = {
-      IsAnalog = false;
+      IsAnalog = true;
       Show24Hour = false;
       ShowAMPM = true;
       ShowSeconds = true;
-      ShowDate = 0;
+      ShowDate = 2;
       ShowDayOfWeek = false;
       ShowDayOfMonth = false;
       FlashDateSeparators = false;
