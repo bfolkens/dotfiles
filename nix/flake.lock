@@ -51,15 +51,16 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796366978,
-        "narHash": "sha256-dpteKlQ5cmbpeiJ6UiuyGBbrdHMoNIFN/LOTeAL9M/c=",
-        "owner": "elixir-lang",
+        "lastModified": 1796083536,
+        "narHash": "sha256-YNECbOMgma/E/UDQTFqViko3dGSFm66AsUt9hq/J00s=",
+        "owner": "expert-lsp",
         "repo": "expert",
-        "rev": "cef6b7499173c20fa2eb19819e1ef571d8945aa9",
+        "rev": "6cf2b7da460eb1d90819de9198359648a853416b",
         "type": "github"
       },
       "original": {
-        "owner": "elixir-lang",
+        "owner": "expert-lsp",
+        "ref": "v0.2",
         "repo": "expert",
         "type": "github"
       }

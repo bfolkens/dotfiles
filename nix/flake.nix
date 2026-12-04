@@ -16,7 +16,7 @@
     };
 
     # Other sources
-    elixir-expert-lsp.url = "github:elixir-lang/expert";
+    elixir-expert-lsp.url = "github:expert-lsp/expert/v0.2";
     jj-starship.url = "github:dmmulroy/jj-starship";
     krew-nix.url = "github:n-at-han-k/krew.nix";
     mole.url = "github:tw93/Mole";
